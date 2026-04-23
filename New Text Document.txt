@@ -1,0 +1,4 @@
+- database leaderboard (tanggal, username, score, level yg dicapai)
+- slicing design
+- laporan nge fix diagaram
+- tukar block (change storage 1)
